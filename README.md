@@ -1,9 +1,6 @@
-```
-╭─╮╭─╮╭─╴╶┬╴╭─╮╭─╮╷╭╮╷
-├─╯├┬╯├╴  │ ├┬╯├─┤││╰┤
-╵  ╵╰╴╰─╴ ╵ ╵╰╴╵ ╵╵╵ ╵
-```
-# pretrain: training examples
+<img src="https://pretrain-lib.github.io/pretrain/logo_white.png" width="200px">
+
+# Pretrain: training examples
 
 Install the library first (`pip install pretrain-0.2.0-py3-none-any.whl`), then run any script with `python <file>`.
 
