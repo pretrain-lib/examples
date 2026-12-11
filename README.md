@@ -17,7 +17,7 @@ Install the library first (`pip install pretrain-0.2.0-py3-none-any.whl`), then 
 | `09_text_to_image_from_scratch.py` | text-to-image from scratch (makes its own shapes dataset) | GPU recommended |
 | `10_finetune_stable_diffusion_lora.py` | LoRA on Stable Diffusion 1.5 | GPU 8 GB+, internet |
 | `11_resume_export_convert.py` | resume from a checkpoint, export to HF / .pt / .npz / .gguf | `corpus.txt` |
-| `micro.py` | a script that trains a llama model in 6 lines / 594 characters | internet, any GPU (minutes on a T4) |
+| `micro.py` | a script that trains a llama model in 1 lines / 346 characters| internet, any GPU (minutes on a T4) |
 | `cli_examples.sh` | the same things as `pretrain ...` commands | |
 
 Tips
